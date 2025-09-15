@@ -1,0 +1,15 @@
+# Core Libraries
+pandas
+numpy
+faker
+
+# Web Framework & API
+fastapi
+uvicorn
+
+# Dashboard
+plotly
+dash
+
+# Notebooks
+jupyter
